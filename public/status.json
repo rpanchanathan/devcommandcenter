@@ -21,8 +21,8 @@
     "post-sales": {
       "health": "healthy",
       "message": "OK",
-      "lastCheck": "2026-12-18T22:13:32.420988Z",
-      "lastSuccess": "2026-12-18T22:13:32.420988Z"
+      "lastCheck": "2026-12-18T23:13:38.554667Z",
+      "lastSuccess": "2026-12-18T23:13:38.554667Z"
     },
     "ei-ats": {
       "health": "error",
@@ -33,8 +33,8 @@
     "gsp26-chatbot": {
       "health": "healthy",
       "message": "OK",
-      "lastCheck": "2026-12-18T22:13:32.420988Z",
-      "lastSuccess": "2026-12-18T22:13:32.420988Z"
+      "lastCheck": "2026-12-18T23:13:38.554667Z",
+      "lastSuccess": "2026-12-18T23:13:38.554667Z"
     },
     "resume-screening": {
       "health": "error",
@@ -51,20 +51,20 @@
     "websites": {
       "health": "healthy",
       "message": "OK",
-      "lastCheck": "2026-12-18T22:13:32.420988Z",
-      "lastSuccess": "2026-12-18T22:13:32.420988Z"
+      "lastCheck": "2026-12-18T23:13:38.554667Z",
+      "lastSuccess": "2026-12-18T23:13:38.554667Z"
     },
     "mycliniq": {
       "health": "healthy",
       "message": "OK",
-      "lastCheck": "2026-12-18T22:13:32.420988Z",
-      "lastSuccess": "2026-12-18T22:13:32.420988Z"
+      "lastCheck": "2026-12-18T23:13:38.554667Z",
+      "lastSuccess": "2026-12-18T23:13:38.554667Z"
     },
     "clubgw": {
       "health": "healthy",
       "message": "OK",
-      "lastCheck": "2026-12-18T22:13:32.420988Z",
-      "lastSuccess": "2026-12-18T22:13:32.420988Z"
+      "lastCheck": "2026-12-18T23:13:38.554667Z",
+      "lastSuccess": "2026-12-18T23:13:38.554667Z"
     },
     "youtube-mcp": {
       "health": "healthy",
@@ -75,8 +75,8 @@
     "chimplyfun": {
       "health": "healthy",
       "message": "OK",
-      "lastCheck": "2026-12-18T22:13:32.420988Z",
-      "lastSuccess": "2026-12-18T22:13:32.420988Z"
+      "lastCheck": "2026-12-18T23:13:38.554667Z",
+      "lastSuccess": "2026-12-18T23:13:38.554667Z"
     },
     "bridge": {
       "health": "healthy",
@@ -87,8 +87,8 @@
     "devcommandcenter": {
       "health": "healthy",
       "message": "OK",
-      "lastCheck": "2026-12-18T22:13:32.420988Z",
-      "lastSuccess": "2026-12-18T22:13:32.420988Z"
+      "lastCheck": "2026-12-18T23:13:38.554667Z",
+      "lastSuccess": "2026-12-18T23:13:38.554667Z"
     },
     "whatsapp-workflows": {
       "health": "healthy",
@@ -127,5 +127,5 @@
       "lastSuccess": "2026-01-07T10:00:00Z"
     }
   },
-  "lastUpdated": "2026-12-18T22:13:32.420988Z"
+  "lastUpdated": "2026-12-18T23:13:38.554667Z"
 }
